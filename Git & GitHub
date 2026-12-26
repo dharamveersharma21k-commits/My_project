@@ -1,0 +1,63 @@
+
+import random
+
+def roll_dice():
+    dice = random.randint(1, 6)
+
+    dice_faces = {
+        1: ["┌───────┐",
+            "│       │",
+            "│   ●   │",
+            "│       │",
+            "└───────┘"],
+
+        2: ["┌───────┐",
+            "│ ●     │",
+            "│       │",
+            "│     ● │",
+            "└───────┘"],
+
+        3: ["┌───────┐",
+            "│ ●     │",
+            "│   ●   │",
+            "│     ● │",
+            "└───────┘"],
+
+        4: ["┌───────┐",
+            "│ ●   ● │",
+            "│       │",
+            "│ ●   ● │",
+            "└───────┘"],
+
+        5: ["┌───────┐",
+            "│ ●   ● │",
+            "│   ●   │",
+            "│ ●   ● │",
+            "└───────┘"],
+
+        6: ["┌───────┐",
+            "│ ●   ● │",
+            "│ ●   ● │",
+            "│ ●   ● │",
+            "└───────┘"]
+    }
+
+    print("\nRolling dice...\n")
+
+    for line in dice_faces[dice]:
+        print(line)
+
+    print("\nYou got:", dice)
+
+
+print("===== DICE ROLLING GAME =====")
+
+while True:
+    choice = input("\nPress Enter to roll or type 'q' to quit: ")
+
+    if choice.lower() == "q":
+        print("Thanks for playing!")
+        break
+
+    roll_dice()
+
